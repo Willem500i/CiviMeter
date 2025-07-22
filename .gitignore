@@ -1,4 +1,5 @@
 backend/.terraform/
+backend/venv/
 backend/.terraform/*
 lib/*
 lib/
