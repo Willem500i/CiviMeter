@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const USE_DUMMY_API = false; // Set this to false to use real API calls
+const USE_DUMMY_API = true; // Set this to false to use real API calls
 
 const API_URL = "http://192.168.183.86:5000/";
 
